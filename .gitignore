@@ -1,0 +1,7 @@
+.env
+satootatv_cache.db
+token.json
+client_secrets.json
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
